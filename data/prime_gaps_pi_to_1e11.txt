@@ -1,0 +1,9 @@
+x=1000 pi=168 d_excl_straddle=20 first_excl=887 d_incl_straddle=20 first_incl=887
+x=10000 pi=1229 d_excl_straddle=36 first_excl=9551 d_incl_straddle=36 first_incl=9551
+x=100000 pi=9592 d_excl_straddle=72 first_excl=31397 d_incl_straddle=72 first_incl=31397
+x=1000000 pi=78498 d_excl_straddle=114 first_excl=492113 d_incl_straddle=114 first_incl=492113
+x=10000000 pi=664579 d_excl_straddle=154 first_excl=4652353 d_incl_straddle=154 first_incl=4652353
+x=100000000 pi=5761455 d_excl_straddle=220 first_excl=47326693 d_incl_straddle=220 first_incl=47326693
+x=1000000000 pi=50847534 d_excl_straddle=282 first_excl=436273009 d_incl_straddle=282 first_incl=436273009
+x=10000000000 pi=455052511 d_excl_straddle=354 first_excl=4302407359 d_incl_straddle=354 first_incl=4302407359
+x=100000000000 pi=4118054813 d=464 first=42652618343 (last cut; no straddle info)
